@@ -1,0 +1,89 @@
+h1{
+  font-family: "Montenegrin Gothic One", serif;
+  font-weight: 400;
+  font-size: 50px;
+  font-style: normal;
+  color: #F62440;
+}
+
+body{
+    background-color: #FFFAF3;
+}
+.logo{
+  display: block;
+  margin: 0;
+  width: 60px;
+  float:left
+}
+.main{
+    margin-top: 0%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.img{
+    float: left;
+    margin-right: 20px;
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px #888888;
+}
+.segment1{
+    float: left;
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+.segment2{
+    float: right;
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+.contant{
+    display: inline-block;
+}
+
+.card{
+    width: 45%;
+}
+.footer{
+    background-color: #F62440;
+    height: 25px;
+    width: 100%;
+    position: absolute;
+    bottom: 0px;
+    margin: 0px;
+}
+.rights{
+    color: rgb(252, 252, 252);
+    text-align: center;
+    font-size: 15px;
+    bottom: 0px;
+    margin: 0px;
+}
+@media  (min-width: 390px) and (max-width: 833px) {
+    .card{
+        width: 100%;
+    }
+    h1{
+        font-family: "Montenegrin Gothic One", serif;
+        font-weight: 400;
+        font-size: 25px;
+        font-style: normal;
+        color: #F62440;
+    }
+    .logo{
+        display: block;
+        margin: 0;
+        width: 50px;
+        float:left
+    }
+    .segment2{
+    float: left;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    }
+
+}
