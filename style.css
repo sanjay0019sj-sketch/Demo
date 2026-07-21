@@ -66,6 +66,10 @@ body{
 @media  (min-width: 390px) and (max-width: 833px) {
     .card{
         width: 100%;
+        margin-right: 20px;
+    }
+    .text{
+        margin: 20px;
     }
     h1{
         font-family: "Montenegrin Gothic One", serif;
